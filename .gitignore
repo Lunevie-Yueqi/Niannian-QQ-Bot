@@ -1,0 +1,50 @@
+# 本地凭据与配置
+.env
+.env.*
+!.env.example
+/common/gcp-key.json
+*.local.json
+*.pem
+*.key
+
+# 运行数据、备份和个人分析资料
+userdata.json
+/bot_state.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+/backups/
+/outputs/
+/code_db/
+/common/code_db/
+*.log
+
+/data/images/*
+!/data/images/fox/
+/data/photo_metadata.json
+
+# 本地程序与独立字幕项目
+/NapCat/
+/NapCat.Shell.Windows.OneKey/
+/live_subtitles/
+napcat.quick.bat
+*.lnk
+
+# 一次性玩家数据修复及其私人样本
+/maintenance/rift_ranch_economy_report.py
+/maintenance/rollback_invalid_pet_stardust.py
+/maintenance/rollback_rift_test_progress.py
+/tests/test_invalid_pet_stardust_rollback.py
+
+# Python 环境与工具缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*$py.class
+.cache/
+.pytest_cache/
+.ruff_cache/
