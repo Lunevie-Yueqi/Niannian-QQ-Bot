@@ -47,3 +47,18 @@ OneBot V11 客户端需要单独安装，将反向 WebSocket 地址指向 `ws://
 
 - Lunevie 与小缘
 - ChatGPT、Codex 与 Gemini：协助开发与维护。
+
+## 使用许可
+
+年年 QQ Bot 欢迎个人学习、非商业部署、修改及二次开发。
+
+若您重新发布本项目或基于本项目修改后的版本，请保留原有版权及许可证声明，并在显著位置明确标注原作者和原项目地址。
+
+- 原作者：Lunevie 与小缘
+- 原项目：[https://github.com/Lunevie-Yueqi/Niannian-QQ-Bot](https://github.com/Lunevie-Yueqi/Niannian-QQ-Bot)
+
+本项目禁止商业使用，包括但不限于付费部署服务、收费运营、出售源码、出售修改版本及利用本项目提供营利性服务。
+
+详细授权条款见 [LICENSE](LICENSE) 文件。
+
+感谢您对原创开发者及其劳动成果的尊重。
